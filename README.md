@@ -55,32 +55,18 @@
 ![Laravel Pint](https://img.shields.io/badge/Laravel_Pint-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### 🌱 Open Source
+<!-- ### 🌱 Open Source
 
 Contribuo com o **[sped-nfe](https://github.com/nfephp-org/sped-nfe)**, biblioteca PHP open source para emissão de NF-e e NFC-e usada por muitos sistemas fiscais no Brasil.
 
-[![sped-nfe](https://github-readme-stats.vercel.app/api/pin/?username=nfephp-org&repo=sped-nfe&theme=github_dark&hide_border=true)](https://github.com/nfephp-org/sped-nfe)
+[![sped-nfe](https://github-readme-stats.vercel.app/api/pin/?username=nfephp-org&repo=sped-nfe&theme=github_dark&hide_border=true)](https://github.com/nfephp-org/sped-nfe) -->
 
 ### 📚 Estudando agora
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![IA aplicada](https://img.shields.io/badge/IA_aplicada-6E40C9?style=flat)
 ![DevOps](https://img.shields.io/badge/DevOps-0A66C2?style=flat)
 
-### 📊 Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cavalcantefht&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cavalcantefht&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
-</p>
-
 ### 📫 Contato
 
-<!--
-  Descomente e preencha com seus dados:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/SEU-USUARIO)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@exemplo.com)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cavalcantefht)
